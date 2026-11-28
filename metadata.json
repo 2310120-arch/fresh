@@ -1,0 +1,6 @@
+{
+  "name": "FreshBasket",
+  "description": "Everyday Freshness — Online grocery supermarket for Bangladesh with zone-based delivery slots, bilingual EN/বাংলা catalog, Cash on Delivery, bKash/Nagad/card checkout, and warehouse packing operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
